@@ -1,16 +1,101 @@
-## Hi there 👋
+ <div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,100:27364B&height=180&section=header&text=BUILDING%20SOMETHING%20USEFUL&fontSize=27&fontColor=FFFFFF&fontAlignY=48&desc=Technology%20%7C%20Creativity%20%7C%20Open%20Source&descSize=13&descAlignY=70" width="100%" />
 
-<!--
-**TUPEH/TUPEH** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hello, I’m TUPEH 👋
 
-Here are some ideas to get you started:
+Exploring technology. Building things.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+探索技术，创造有用的东西。
+
+GitHub · Projects
+
+</div>
+
+⸻
+
+ About Me · 关于我
+
+I’m a technology enthusiast interested in Apple’s ecosystem, native iOS development and open-source software.
+
+热爱 Apple 生态、原生 iOS 开发与开源软件，喜欢研究技术背后的原理，并尝试把想法变成真正可用的产品。
+
+* 📱 Exploring iOS development with SwiftUI
+* 🛠️ Building native applications and open-source projects
+* 🦀 Interested in Rust and cross-platform technology
+* 🍎 Passionate about Apple platforms and software engineering
+* 🌱 Always learning, always building
+
+⸻
+
+⚡ Tech Stack · 技术栈
+
+Currently Exploring
+
+<p>
+<img src="https://img.shields.io/badge/Swift-FA7343?style=flat-square&logo=swift&logoColor=white"/>
+<img src="https://img.shields.io/badge/SwiftUI-007AFF?style=flat-square&logo=swift&logoColor=white"/>
+<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white"/>
+</p>
+
+Development Tools
+
+<p>
+<img src="https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
+</p>
+
+⸻
+
+🚀 Featured Project · 精选项目
+
+LocalSend SwiftUI
+
+A native iOS-focused SwiftUI rewrite of LocalSend.
+
+基于 SwiftUI 探索 LocalSend 的原生 iOS 重构，目标是结合 Apple 原生体验与 LocalSend 的跨平台文件传输能力。
+
+* Native SwiftUI interface
+* Rust Core integration direction
+* Clean architecture and modular development
+* Open-source development
+
+Status: 🚧 In Development
+
+Explore Repository →
+
+⸻
+
+📊 GitHub Statistics · GitHub 数据
+
+<div align="center">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=TUPEH&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TUPEH&layout=compact&theme=transparent&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=TUPEH&theme=transparent&hide_border=true" />
+</div>
+
+⸻
+
+🐍 Contribution Graph · 贡献记录
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/TUPEH/TUPEH/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake animation"/>
+</div>
+
+⸻
+
+💭 Philosophy · 开发理念
+
+Build things that matter.
+
+做有价值的东西，而不只是追逐新技术。
+
+<div align="center">
+
+Thanks for visiting!
+
+感谢访问我的 GitHub 主页。
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:27364B,100:111827&height=80&section=footer&text=Stay%20Curious.%20Keep%20Building.&fontSize=17&fontColor=FFFFFF" width="100%"/>
+</div>
