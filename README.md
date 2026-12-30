@@ -1,7 +1,7 @@
  <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,100:27364B&height=180&section=header&text=BUILDING%20SOMETHING%20USEFUL&fontSize=27&fontColor=FFFFFF&fontAlignY=48&desc=Technology%20%7C%20Creativity%20%7C%20Open%20Source&descSize=13&descAlignY=70" width="100%" />
 
-Hello, I’m TUPEH 👋
+Hello, I’m ZeR0o 👋
 
 Exploring technology. Building things.
 
