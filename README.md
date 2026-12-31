@@ -98,12 +98,12 @@ Explore Repository →
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://streak-stats.demolab.com?user=TUPEH&hide_border=true&background=00000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=BBBBBB&dates=888888"
+    srcset="https://raw.githubusercontent.com/TUPEH/TUPEH/output/stats/streak-dark.svg"
   />
   <img
-    src="https://streak-stats.demolab.com?user=TUPEH&hide_border=true&background=00000000&ring=0969DA&fire=0969DA&currStreakLabel=24292F&sideLabels=57606A&dates=888888"
+    src="https://raw.githubusercontent.com/TUPEH/TUPEH/output/stats/streak-light.svg"
     alt="Contribution Streak"
-    width="100%"
+    width="495"
   />
 </picture>
 
