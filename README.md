@@ -67,12 +67,46 @@ Explore Repository →
 
 ⸻
 
-📊 GitHub Statistics · GitHub 数据
+## 📊 GitHub Statistics · GitHub 数据
 
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=TUPEH&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&rank_icon=github" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TUPEH&layout=compact&theme=transparent&hide_border=true" />
-<img src="https://streak-stats.demolab.com?user=TUPEH&theme=transparent&hide_border=true" />
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://github-readme-stats.vercel.app/api?username=TUPEH&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=FFFFFF&text_color=BBBBBB&icon_color=FFFFFF"
+  />
+  <img
+    height="170"
+    src="https://github-readme-stats.vercel.app/api?username=TUPEH&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=24292F&text_color=57606A&icon_color=0969DA"
+    alt="GitHub Stats"
+  />
+</picture>
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=TUPEH&layout=compact&hide_border=true&bg_color=00000000&title_color=FFFFFF&text_color=BBBBBB"
+  />
+  <img
+    height="170"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=TUPEH&layout=compact&hide_border=true&bg_color=00000000&title_color=24292F&text_color=57606A"
+    alt="Most Used Languages"
+  />
+</picture>
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://streak-stats.demolab.com?user=TUPEH&hide_border=true&background=00000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=BBBBBB&dates=888888"
+  />
+  <img
+    src="https://streak-stats.demolab.com?user=TUPEH&hide_border=true&background=00000000&ring=0969DA&fire=0969DA&currStreakLabel=24292F&sideLabels=57606A&dates=888888"
+    alt="Contribution Streak"
+    width="100%"
+  />
+</picture>
+
 </div>
 
 ⸻
