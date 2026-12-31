@@ -74,24 +74,24 @@ Explore Repository →
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://github-readme-stats.vercel.app/api?username=TUPEH&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=FFFFFF&text_color=BBBBBB&icon_color=FFFFFF"
+    srcset="https://raw.githubusercontent.com/TUPEH/TUPEH/output/stats/github-stats-dark.svg"
   />
   <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api?username=TUPEH&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=24292F&text_color=57606A&icon_color=0969DA"
-    alt="GitHub Stats"
+    src="https://raw.githubusercontent.com/TUPEH/TUPEH/output/stats/github-stats-light.svg"
+    alt="GitHub Statistics"
+    width="495"
   />
 </picture>
 
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=TUPEH&layout=compact&hide_border=true&bg_color=00000000&title_color=FFFFFF&text_color=BBBBBB"
+    srcset="https://raw.githubusercontent.com/TUPEH/TUPEH/output/stats/top-langs-dark.svg"
   />
   <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=TUPEH&layout=compact&hide_border=true&bg_color=00000000&title_color=24292F&text_color=57606A"
+    src="https://raw.githubusercontent.com/TUPEH/TUPEH/output/stats/top-langs-light.svg"
     alt="Most Used Languages"
+    width="495"
   />
 </picture>
 
